@@ -7,7 +7,7 @@ Zhafif Yusuf Al Amin \- 109082500137
 
 ### A. Konsep Dasar Tree
 #### 1. Definisi Tree
-ree (pohon) adalah struktur data non-linier yang menyimpan data secara hierarkis. Berbeda dengan array, linked list, stack, dan queue yang datanya berurutan, data pada tree bercabang dari satu titik awal ke titik-titik di bawahnya. Tree tersusun dari node yang dihubungkan oleh garis (edge). Node paling atas disebut root, node yang berada tepat di bawah suatu node disebut child, dan node yang berada tepat di atasnya disebut parent. Node-node yang memiliki parent yang sama disebut sibling, sedangkan node yang tidak punya child disebut leaf.
+tree (pohon) adalah struktur data non-linier yang menyimpan data secara hierarkis. Berbeda dengan array, linked list, stack, dan queue yang datanya berurutan, data pada tree bercabang dari satu titik awal ke titik-titik di bawahnya. Tree tersusun dari node yang dihubungkan oleh garis (edge). Node paling atas disebut root, node yang berada tepat di bawah suatu node disebut child, dan node yang berada tepat di atasnya disebut parent. Node-node yang memiliki parent yang sama disebut sibling, sedangkan node yang tidak punya child disebut leaf.
 
 #### 2. Binary Tree dan Binary Search Tree
 Binary tree adalah tree yang setiap node-nya memiliki paling banyak dua child, yaitu child kiri (left) dan child kanan (right). Binary Search Tree (BST) adalah binary tree dengan aturan tambahan, yaitu semua nilai pada subtree kiri lebih kecil dari nilai node, dan semua nilai pada subtree kanan lebih besar dari nilai node. Aturan ini membuat pencarian data menjadi lebih cepat karena setiap perbandingan dapat membuang satu cabang tree. Pada praktikum ini, nilai yang sama (duplikat) tidak dimasukkan lagi ke dalam tree.
