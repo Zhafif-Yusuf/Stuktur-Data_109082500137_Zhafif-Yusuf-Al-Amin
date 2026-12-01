@@ -768,7 +768,7 @@ int main()
 
 ##### Output 1
 
-![Screenshot Output Unguided 1_1](https://raw.githubusercontent.com/Zhafif-Yusuf/Stuktur-Data_109082500137_Zhafif-Yusuf-Al-Amin/main/Modul%2010/output/OutputSoal1.png)
+![Screenshot Output Unguided 1_1](https://raw.githubusercontent.com/Zhafif-Yusuf/Stuktur-Data_109082500137_Zhafif-Yusuf-Al-Amin/main/Modul%209/output/OutputSoal1.png)
 
 program yang memakai ADT Binary Search Tree (linked list) di bstree.h, bstree.cpp, dan main.cpp. Soal 1: data 1, 2, 6, 4, 5, 3, 6, 7 dimasukkan dengan insertNode (angka 6 yang kedua tidak masuk karena duplikat), lalu printInorder menampilkan hasil terurut naik. Soal 2: fungsi rekursif hitungJumlahNode, hitungTotalInfo, dan hitungKedalaman menghasilkan 7 node, total 28, dan kedalaman 5 (jalur 1 - 2 - 6 - 4 - 5). Soal 3: tree dibentuk dengan urutan insert 6, 4, 7, 2, 5, 1, 3 agar sesuai gambar, lalu pre-order (root, kiri, kanan) menghasilkan 6 - 4 - 2 - 1 - 3 - 5 - 7 dan post-order (kiri, kanan, root) menghasilkan 1 - 3 - 2 - 5 - 4 - 7 - 6
 
