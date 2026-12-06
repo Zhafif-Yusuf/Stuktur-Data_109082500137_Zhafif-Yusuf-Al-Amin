@@ -1192,6 +1192,7 @@ int main() {
 
 ![Screenshot Output Unguided 1_1](https://raw.githubusercontent.com/Zhafif-Yusuf/Stuktur-Data_109082500137_Zhafif-Yusuf-Al-Amin/main/Modul%2013/output/OutputSoal1.png)
 
+Program ini membuat ADT Circular Linked List untuk data mahasiswa, yaitu list yang pointer next node terakhirnya menunjuk kembali ke node pertama (First), sehingga penelusuran berhenti saat kembali ke First (do-while). Di main.cpp, data dimasukkan dengan insertFirst, insertLast, dan insertAfter, dengan posisi node dicari lewat findElm berdasarkan NIM. Hasil akhirnya, printInfo menampilkan urutan Ali, Bobi, Hilmi, Danu, Eli, Fahmi, Gita, dan Cindi.
 
 
 ## Kesimpulan 
