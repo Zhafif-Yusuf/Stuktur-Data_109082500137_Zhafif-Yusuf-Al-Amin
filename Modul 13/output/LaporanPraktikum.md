@@ -31,8 +31,6 @@ Pencarian parent dilakukan dengan menelusuri list induk sampai id yang dicari di
 #### 5. Operasi Penelusuran (Print)
 Fungsi printStrukturMLL menampilkan seluruh isi MLL, yaitu setiap parent beserta anak-anaknya. Fungsi printListInduk hanya menampilkan list induk, dan printListAnak menampilkan list anak dari satu node parent. Jika list kosong, ditampilkan pesan bahwa list kosong.
 
-#### 6. Operasi Lain (Size, Height, Most Left, Most Right) edit
-edit Size menghitung jumlah seluruh node, yaitu 1 ditambah size subtree kiri dan size subtree kanan. Height menghitung tinggi tree, yaitu jumlah level terdalam dari root. Mostleft adalah node paling kiri (nilai terkecil) dan mostright adalah node paling kanan (nilai terbesar).
 
 ## Guided 1
 
